@@ -25,7 +25,7 @@ This page is for collecting and compiling resources about computational skills a
 	- Sphinx, Doxygen, etc
 - software design concepts
 	- Scoping work
-	- Technical requirements
+	- Technical requirements & requirements management
 	- QA requirements, risks, failure modes
 	- V&V
 	- automated testing
@@ -37,6 +37,8 @@ This page is for collecting and compiling resources about computational skills a
 
 ## Intermediate to advanced skills
 - Object-oriented programming
+- Namespaces
+- public/protected/private
 - CI/CD
 - GPU vs MPI
 - CUDA 101
