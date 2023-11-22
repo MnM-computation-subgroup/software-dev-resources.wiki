@@ -26,7 +26,7 @@ This page is for collecting and compiling resources about computational skills a
 - software design concepts
 	- Scoping work
 	- Technical requirements & requirements management
-        * Configuration management
+        - Configuration management
 	- QA requirements, risks, failure modes
 	- V&V
 	- automated testing
