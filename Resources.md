@@ -33,6 +33,7 @@ This page is for collecting and compiling resources about computational skills a
 	- automated testing
 * writing clean reusable code
 * test-driven development
+  * fail fast, fail often
 * is this the right tool for the problem at hand?
   * how do you assess that?
 
