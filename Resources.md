@@ -37,6 +37,7 @@ This page is for collecting and compiling resources about computational skills a
 
 ## Intermediate to advanced skills
 - Object-oriented programming
+- CI/CD
 - GPU vs MPI
 - CUDA 101
 - CMake
