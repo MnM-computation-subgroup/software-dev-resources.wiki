@@ -62,8 +62,9 @@ This page is for collecting and compiling resources about computational skills a
 * single vs multidevice GPU
 	* precautions
 	* when it becomes slower than multithreaded CPUs (data transfers/IO)
-*  profiles and formatting tools/linters
+* profiles and formatting tools/linters
 * Meshing (cubit, etc)
+* minimum viable product, "rapid prototyping"
 
 ## Languages and code skills
 * C++
