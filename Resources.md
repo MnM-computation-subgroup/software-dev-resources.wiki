@@ -1,7 +1,7 @@
 # Welcome! 
 This page is for collecting and compiling resources about computational skills and best practices for the group. 
 
-Ideas for topics to include:
+# Ideas for topics to include:
 ## Fundamental computational skills
  - navigating a terminal
 	- basic bash skills
